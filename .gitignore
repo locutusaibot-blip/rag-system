@@ -8,3 +8,9 @@ build/
 target/
 *.swp
 .DS_Store
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
