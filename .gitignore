@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+build/
+*.log
+.env
+.env.local
+target/
+*.swp
+.DS_Store
